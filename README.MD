@@ -11,7 +11,8 @@ YOU CAN PLAY IT WITH YOUR FRIEND. ENJOY AND HAVE FUN
 YOU CAN USE IT :
 
 git clone https://github.com/1tubeligh27-gif/TIC-TAC-TOE.git
-cd TIC TAC TOE
+
+cd TIC-TAC-TOE
 python tictac.py
 
 NEXT : 
